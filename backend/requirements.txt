@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+neo4j
+pytest
+black
+flake8
+pydantic-settings
